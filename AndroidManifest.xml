@@ -11,7 +11,7 @@
         android:theme="@android:style/Theme.Material.Light.NoActionBar">
 
         <activity
-            android:name=".MainActivity"
+            android:name="com.smartwa.assistant.MainActivity"
             android:exported="true">
 
             <intent-filter>
@@ -22,8 +22,7 @@
         </activity>
 
         <service
-            android:name=".WhatsAppNotificationListener"
-            android:label="Smart WA Assistant"
+            android:name="com.smartwa.assistant.WhatsAppNotificationListener"
             android:permission="android.permission.BIND_NOTIFICATION_LISTENER_SERVICE"
             android:exported="true">
 
